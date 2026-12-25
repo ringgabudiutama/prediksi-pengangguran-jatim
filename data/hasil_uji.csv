@@ -1,0 +1,6 @@
+model,t2023,t2024,t2025,pilih,rata
+Ikut rata-rata,0.459,0.317,0.362,0.388,0.379
+Random forest,0.54,0.338,0.377,0.439,0.419
+Sama seperti tahun lalu,0.647,0.622,0.335,0.634,0.534
+Tren daerah sendiri,0.909,0.441,0.36,0.675,0.57
+Regresi ridge,1.785,0.416,0.319,1.101,0.84
