@@ -1,8 +1,14 @@
 # Prediksi Pengangguran Jawa Timur 2026
 
+![Prediksi Pengangguran Jawa Timur 2026](docs/gambar/sampul.jpg)
+
 Dashboard data science yang menebak tingkat pengangguran 38 daerah di Jawa Timur, lengkap dengan ujian seberapa jauh tebakannya meleset.
 
-![Tampilan dashboard](docs/screenshot.png)
+| | |
+| --- | --- |
+| **Peran** | Data science dan visualisasi |
+| **Teknologi** | Python, pandas, scikit-learn, D3.js |
+| **Data** | BPS Jawa Timur, 38 kabupaten/kota, 2020–2025 |
 
 ## Pertanyaan yang dijawab
 
@@ -56,3 +62,12 @@ python scripts/model.py
 
 - [Tingkat pengangguran per kabupaten/kota, BPS Jawa Timur](https://jatim.bps.go.id/id/statistics-table/2/NTQjMg==/tingkat-pengangguran-terbuka-tpt-provinsi-jawa-timur.html)
 - [Rilis ketenagakerjaan Agustus 2026, BPS Jawa Timur](https://jatim.bps.go.id/id/pressrelease/2026/11/05/169976/jumlah-angkatan-kerja-di-provinsi-jawa-timur-pada-agustus-2026-mencapai-25-27-juta-orang.html)
+
+## Proyek terkait
+
+Proyek pasangannya: [Dashboard Pengangguran Jawa Timur](https://github.com/ringgabudiutama/dashboard-pengangguran-jatim), yang membaca kondisi sekarang.
+
+## Pembuat
+
+Ringga Budi Utama, mahasiswa D-IV Teknik Informatika Politeknik Negeri Malang.
+[Portofolio](https://ringgabudiutama.vercel.app) | [LinkedIn](https://www.linkedin.com/in/ringgabudiutama) | [Email](mailto:ringgabudiutama819@gmail.com)
